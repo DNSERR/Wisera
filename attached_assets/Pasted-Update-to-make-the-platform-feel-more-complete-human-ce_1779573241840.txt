@@ -1,0 +1,90 @@
+Update to make the platform feel more complete, human-centered, and intergenerational.
+Please make the following changes:
+Update the tagline/copy
+Replace this phrase everywhere it appears:
+“Intergenerational wisdom at risk of being lost”
+With:
+“Intergenerational Wisdom”
+Add two profile types
+Create two distinct profile flows/cards:
+Wisdom Profile
+For older adults who want to share wisdom, mentorship, stories, companionship, skills, or guidance.
+Include fields such as:
+Name
+Age range
+Location
+Languages spoken
+Areas of wisdom or experience
+Hobbies/interests
+What they enjoy teaching or sharing
+Availability
+Preferred communication style: phone, video, in-person, voice message
+Safety/verification status
+Short personal story or bio
+Youth Profile
+For younger people, students, parents, or families looking for mentorship, tutoring, emotional support, life advice, language practice, companionship, or cultural learning.
+Include fields such as:
+Name
+Age range
+Location
+Languages spoken
+What kind of support they are looking for
+Interests
+Schedule/availability
+Preferred match type
+Parent/guardian approval field if minor
+Safety/verification status
+Short bio
+Add reviews for both sides
+Add review/testimonial sections for both elderly members and younger members/families.
+Each profile should be able to display:
+Star ratings
+Written review
+Reviewer name or initials
+Relationship type, such as “mentor,” “youth”
+Date of review
+Add sample reviews to make the site feel alive and trustworthy.
+Example wisdom profile review:
+“Mrs. Chu has been incredible with my daughter. She shares stories, helps her practice Mandarin, and brings so much warmth to every call.”
+Example young person/family review:
+“Jack is thoughtful, respectful, and genuinely curious. It has been a joy sharing life lessons with him.”
+Add voice-to-text AI profile creation
+Add a feature where users can create their profile by speaking instead of typing.
+The feature should include:
+A button that says: “Create Profile by Voice”
+Voice-to-text capture
+AI-guided questions
+The AI should ask warm, simple profile-building questions
+The AI should summarize the spoken answers into a polished profile
+The user should be able to review and edit before saving
+Example AI voice prompts:
+“Tell me a little about yourself.”
+“What kind of wisdom, skills, or stories would you like to share?”
+“What kind of person would you enjoy connecting with?”
+“What languages do you speak?”
+“What days or times are best for you?”
+“Would you prefer phone, video, or in-person conversations?”
+Add AI speaking assistant
+Add an AI voice assistant that can talk to users and help gather their profile details conversationally.
+The tone should be:
+Warm
+Respectful
+Patient
+Clear
+Easy for older adults to use
+Add simple UI copy:
+“Prefer talking instead of typing? Our AI guide can help you create your profile by voice.”
+Design direction
+Keep the design warm, trustworthy, clean, and human-centered. The site should feel safe for families, respectful toward elders, and inspiring for younger generations.
+Use language around:
+Wisdom
+Belonging
+Mentorship
+Trust
+Legacy
+Connection
+Companionship
+Cultural knowledge
+Intergenerational learning
+Important product positioning
+Make clear that MyWisera is not just a matching app. It is a trusted intergenerational wisdom network where older adults can share life experience and younger generations can receive guidance, support, stories, and human connection.  Get rid of add join waitlist button.  Lave a login button with all the features for a login, password and forgot password information.
