@@ -59,42 +59,42 @@
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
 
-  /* Deep Indigo Background */
-  --background: 232 40% 9%; 
-  /* Warm cream foreground */
-  --foreground: 40 30% 95%;
+  /* Warm deep blue background */
+  --background: 214 58% 14%;
+  /* Soft warm cream foreground */
+  --foreground: 38 45% 96%;
 
-  /* Subtle borders */
-  --border: 232 30% 18%;
+  /* Borders */
+  --border: 214 45% 24%;
 
-  /* Cards slightly lighter than background */
-  --card: 232 35% 12%;
-  --card-foreground: 40 30% 95%;
-  --card-border: 232 30% 18%;
+  /* Cards — slightly brighter blue */
+  --card: 214 52% 18%;
+  --card-foreground: 38 45% 96%;
+  --card-border: 214 45% 26%;
 
-  --popover: 232 35% 12%;
-  --popover-foreground: 40 30% 95%;
-  --popover-border: 232 30% 18%;
+  --popover: 214 52% 18%;
+  --popover-foreground: 38 45% 96%;
+  --popover-border: 214 45% 26%;
 
   /* Warm amber/gold primary */
-  --primary: 35 90% 60%;
-  --primary-foreground: 232 40% 9%;
+  --primary: 35 92% 62%;
+  --primary-foreground: 214 58% 10%;
 
-  /* Deeper plum/indigo secondary */
-  --secondary: 260 30% 20%;
-  --secondary-foreground: 40 30% 95%;
+  /* Secondary — deeper blue */
+  --secondary: 214 50% 22%;
+  --secondary-foreground: 38 45% 96%;
 
-  --muted: 232 30% 18%;
-  --muted-foreground: 232 20% 70%;
+  --muted: 214 45% 22%;
+  --muted-foreground: 214 22% 72%;
 
-  --accent: 35 90% 60%;
-  --accent-foreground: 232 40% 9%;
+  --accent: 35 92% 62%;
+  --accent-foreground: 214 58% 10%;
 
   --destructive: 0 62.8% 30.6%;
-  --destructive-foreground: 40 30% 95%;
+  --destructive-foreground: 38 45% 96%;
 
-  --input: 232 30% 22%;
-  --ring: 35 90% 60%;
+  --input: 214 45% 24%;
+  --ring: 35 92% 62%;
 
   --app-font-sans: 'Plus Jakarta Sans', sans-serif;
   --app-font-serif: 'Fraunces', serif;
