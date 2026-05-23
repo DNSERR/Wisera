@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "7yxDiTR7MFNzRhvDV5FTh"
+uri = "file://artifacts/wisera/public/hero-bg.png"
+type = "image"
+title = "Warm glowing abstract connection"
+
+[[generated]]
+id = "KqDIexTjvRIar9BUuZYnV"
+uri = "file://artifacts/wisera/public/graph-bg.png"
+type = "image"
+title = "Abstract nodes graph"
+
+[[generated]]
+id = "6h8ev1oVZyExN5r7Mpp3M"
+uri = "file://artifacts/wisera/public/story.png"
+type = "image"
+title = "Elderly woman mentoring child"

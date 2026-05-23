@@ -1,0 +1,217 @@
+We are building an AI-native, Human-Centered platform called Wisera.
+
+Wisera is a proactive social intelligence system that predicts and strengthens meaningful human relationships before connection breaks down.
+
+Instead of waiting for users to manually search for companionship, mentorship, or support, the platform continuously builds a secure, privacy-first Living Human Graph that maps:
+
+personal goals
+
+interests
+
+communication styles
+
+emotional patterns
+
+learning needs
+
+schedules
+
+cognitive preferences
+
+family dynamics
+
+life experiences
+
+
+The system’s mission is not replacing people.
+
+Its mission is strengthening human connection.
+
+Primary use case:
+
+Match elderly adults with wisdom, experience,  and available time with families, children, students, or individuals seeking mentorship, tutoring, companionship, emotional support, or learning opportunities.
+
+The AI continuously predicts needs before users explicitly request them.
+
+Examples:
+
+predicts increasing loneliness risk for an elderly user
+
+identifies children needing attention or tutoring
+
+recognizes mentorship opportunities
+
+detects schedule conflicts
+
+surfaces knowledge gaps
+
+suggests meaningful human interactions
+
+
+The system functions as a proactive cognitive and social mirror.
+
+Multi-agent architecture:
+
+Agent 1 — Human Compatibility Agent
+
+Optimizes:
+
+personality fit
+
+interests
+
+energy levels
+
+teaching style
+
+emotional compatibility
+
+communication preferences
+
+
+Agent 2 — Safety & Trust Agent
+
+Monitors:
+
+identity verification
+
+background checks
+
+anomaly detection
+
+behavioral risk signals
+
+fraud prevention
+
+
+Agent 3 — Predictive Support Agent
+
+Forecasts:
+
+loneliness risk
+
+emotional disengagement
+
+learning gaps
+
+social isolation trends
+
+future support needs
+
+
+Agent 4 — Memory Graph Agent
+
+Builds:
+
+dynamic relationship maps
+
+evolving user context
+
+shared experiences
+
+knowledge preservation
+
+
+Agent 5 — Scenario Simulation Agent
+
+Simulates:
+
+potential outcomes of matches
+
+engagement success probability
+
+relationship sustainability
+
+social wellbeing impact
+
+
+Human-Centered AI principles:
+
+AI augments humans rather than replacing them
+
+privacy-first architecture
+
+explainable recommendations
+
+human approval for all matches
+
+transparent trust scoring
+
+local-first data processing where possible
+
+
+Emotional demo story:
+
+“Meet Margaret, a retired teacher who lost her husband and increasingly feels isolated.”
+
+The AI detects reduced social engagement and predicts increasing loneliness risk.
+
+The system identifies Alex:
+
+age 10
+
+struggling with reading
+
+parents working long hours
+
+interested in science and storytelling
+
+
+The AI predicts a high compatibility score.
+
+Margaret begins helping Alex weekly.
+
+Results:
+
+Alex’s academic confidence improves
+
+parents gain support
+
+Margaret regains purpose and connection
+
+
+AI did not replace humans.
+
+AI created stronger humans.
+
+Potential impact:
+
+reduce loneliness
+
+preserve intergenerational wisdom
+
+support childcare
+
+improve education
+
+improve mental wellbeing
+
+strengthen communities
+
+
+Tagline:
+
+“Predicting connection before people feel alone.”
+
+For the actual hackathon presentation, I would structure the deck:
+
+The Problem → loneliness, childcare burden, knowledge loss
+
+Why current AI fails → replaces humans
+
+Our insight → AI should strengthen humans
+
+Demo story (Margaret)
+
+Living Human Graph animation
+
+Multi-agent architecture
+
+Trust + safety layer
+
+Human-centered principles
+
+Future vision
+
+
+“Predicting connection before people feel a
